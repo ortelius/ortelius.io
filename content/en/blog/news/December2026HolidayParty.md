@@ -39,7 +39,7 @@ Join us for Beer & Donuts, our semi-annual Ortelius tradition celebrating the in
 
 ### 9:30AM MT - 10:00AM MT The Gift of a More Secure Open Source Ecosystem: Introducing Akrites 
 
-<img src="/images/AkritesIntroduction-CFreeman.jpg" alt="Christina Freeman" height="300px" width="500px" /> 
+<img src="/images/AkritesIntroduction-CFreeman.png" alt="Christina Freeman" height="300px" width="500px" /> 
 <p></p>
 As AI accelerates vulnerability discovery, open source maintainers face increasing pressure to manage security reports and deliver fixes. Join [Christina Freeman](https://www.linkedin.com/in/christina-freeman-4b08062/) for an introduction to Akrites, an initiative focused on collaborative vulnerability management, reducing maintainer burnout, and strengthening open source security. Discover how communities like Ortelius can work together to build a more secure software ecosystem in 2027 and beyond.
 

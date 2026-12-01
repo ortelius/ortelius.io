@@ -78,7 +78,7 @@ The objective isn’t just to get Ortelius running on your laptop. It’s to giv
 <p></p>
 <br>
 
-<img src="/images/AkritesIntroduction-CFreeman.jpg" alt="Christina Freman" height="200px" width="400px" />
+<img src="/images/AkritesIntroduction-CFreeman.png" alt="Christina Freman" height="200px" width="400px" />
 <p></p>
 <br>
 </div>
