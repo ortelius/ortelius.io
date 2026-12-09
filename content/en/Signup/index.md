@@ -180,7 +180,7 @@ Track dependencies, monitor security advisories, and provide greater transparenc
 
 ## Free and Open Source. Governed by the Community.
 
-Ortelius is an open-source project from the Linux Foundation ecosystem, incubating at the Continuous Delivery Foundation. The project follows an open governance model where contributors and adopters can participate in technical discussions, propose features, report issues, and help shape the roadmap.
+Ortelius is an open-source project from the Linux Foundation ecosystem, incubating at the Open Source Security Foundation (OpenSSF). The project follows an open governance model where contributors and adopters can participate in technical discussions, propose features, report issues, and help shape the roadmap.
 
 Ortelius is built around the principle that post-deployment software vulnerability management should be accessible to every development and security team, not only organizations with enterprise security budgets. The source code is openly available, and the community welcomes contributions from developers, security engineers, DevOps practitioners, documentation writers, and open-source advocates.
 

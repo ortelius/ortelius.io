@@ -118,7 +118,7 @@ Don’t be shy, schedule a call with [Steve Taylor](https://calendar.app.google/
 <br>
 </div>
 
-Congratulations to [Sacha Wharton](https://www.linkedin.com/in/sachawharton/), [Arvind Singharpuria](https://www.linkedin.com/in/arvind-singharpuria-a88686202/),  [Utkarsh Sharma](https://www.linkedin.com/in/codewithutkarsh/), and [Jing Chen](https://www.linkedin.com/in/jingchen-ku/) in receiving the highest award for contributing to Ortelius -Gold Legend. Sacha and Utkarsh are also recipients of the [Continuous Delivery Foundation's](https://cd.foundation) most valuable contributor award. 
+Congratulations to [Sacha Wharton](https://www.linkedin.com/in/sachawharton/), [Arvind Singharpuria](https://www.linkedin.com/in/arvind-singharpuria-a88686202/),  [Utkarsh Sharma](https://www.linkedin.com/in/codewithutkarsh/), and [Jing Chen](https://www.linkedin.com/in/jingchen-ku/) in receiving the highest award for contributing to Ortelius -Gold Legend. Sacha and Utkarsh are also recipients of the [Open Source Security Foundation's](https://cd.foundation) most valuable contributor award. 
 
 
 {{< /blocks/feature_dual >}}
