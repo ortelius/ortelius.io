@@ -111,7 +111,7 @@ Achievement Levels:
 <tr><td>Craig Perry</td><tr>
 <tr><td>Elizabeth Calderon</td></tr>
 <tr><td>Fahed Dorgaa</td></tr>
-<tr><td>Gordon Uzkay</td></tr>
+<tr><td>Gordon Uszkay</td></tr>
 <tr><td>Pawel Kulecki</td></tr>
 <tr><td>Janane Suresh</td></tr>
 <tr><td>John Kjell</td></tr>
