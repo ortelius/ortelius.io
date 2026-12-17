@@ -46,10 +46,12 @@ Achievement Levels:
 <table>
 <tbody>
 <tr><td>Arvind Singharpuria</td></tr>
+<tr><td>Brian Dawson</td></tr>
 <tr><td>Utkarsh Sharma</td></tr>
 <tr><td>Siddarth Pareek</td></tr>
 <tr><td>Jing Chen</td></tr>
 <tr><td>Kate Scarcella</td></tr>
+<tr><td>Roxanne Joncas</td></tr>
 <tr><td>Sacha Wharton</td></tr>
 <tr><td>Saim Safdar</td></tr>
 <tr><td>Tony Carrato</td></tr>
@@ -103,22 +105,28 @@ Achievement Levels:
 <tr><td>Bimie Babatola</td></tr>
 <tr><td>Brian Fox</td></tr>
 <tr><td>Brad McCoy</td></tr>
+<tr><td>Christina Freeman</td></tr>
 <tr><td>Christopher Hicks</td></tr>
 <tr><td>Christopher Carlson</td></tr>
+<tr><td>Craig Perry</td><tr>
 <tr><td>Elizabeth Calderon</td></tr>
 <tr><td>Fahed Dorgaa</td></tr>
+<tr><td>Gordon Uzkay</td></tr>
 <tr><td>Pawel Kulecki</td></tr>
 <tr><td>Janane Suresh</td></tr>
 <tr><td>John Kjell</td></tr>
 <tr><td>Kate Scarcella</td></tr>
 <tr><td>Karamjot Singh</td></tr>
+<tr><td>Lorri Randle</td></tr>
 <tr><td>Luigi Gubello</td></tr>
+<tr><td>Martin Belanger</td></tr>
 <tr><td>Natch Khongpasuk</td></tr>
 <tr><td>Neetu Jain</td></tr>
 <tr><td>Przemyslaw Roguski</td></tr>
 <tr><td>Raj Shah</td></tr>
 <tr><td>Sacha Wharton</td></tr>
 <tr><td>Saim Safdar</td></tr>
+<tr><td>Sandeep Chakravartty</td></tr>
 <tr><td>Siddharth Jain</td></tr>
 <tr><td>Ujwal Reddy</td></tr>
 <tr><td>Vanessa Toves</td></tr>
